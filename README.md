@@ -59,3 +59,11 @@ Use Buildozer em ambiente Linux/WSL:
    - `buildozer -v android debug`
 
 O APK será gerado em `bin/`.
+
+## Windows Store (MSIX)
+
+Configuração de empacotamento para Microsoft Store disponível em:
+
+- `msix/README_WINDOWS_STORE.md`
+- `msix/make_msix.ps1`
+- `msix/AppxManifest.xml`
